@@ -1,0 +1,13 @@
+{
+  "name": "jwt-issue-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Signs a session token with an RSA key (TraceGuard MB-6 npm major-bump adaptation fixture).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^8.5.1"
+  }
+}
